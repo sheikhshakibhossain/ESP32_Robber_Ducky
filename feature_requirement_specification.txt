@@ -1,0 +1,16 @@
+
+Hardware:
+    - ESP32 devkit
+
+Program:
+    - keylogger
+        - after a delay send all saved texts
+    - remote shell
+    - steals passwd/hash saved in software directories (ie:chrome,firefox etc.)
+
+Features:
+    - Self hosted web UI
+    - Connect to PC
+        - instantly detects OS-type
+            - installs a program
+
